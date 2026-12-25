@@ -1,10 +1,10 @@
 name = "warp-yaml"
 main = "_worker.js"
 compatibility_date = "2024-11-06"
-workers_dev = true
 
 [[kv_namespaces]]
 binding = "KV"
+id = ""
 
 [vars]
 ADMIN_RAW_BASE = "https://raw.githubusercontent.com/char98k/WARP.yaml/main/admin"
